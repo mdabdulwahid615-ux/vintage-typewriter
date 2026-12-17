@@ -29,7 +29,8 @@ jobs:
         run: |
           mkdir project
           unzip -q vintage-typewriter-phone-build.zip -d project
-
+      - name: Create app folder
+        run: mkdir -p project/app/src/main/res/xml
       - name: Create Gradle settings
         run: |
           cat > project/settings.gradle.kts <<'EOF'
