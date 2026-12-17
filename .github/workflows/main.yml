@@ -78,8 +78,6 @@ jobs:
           }
           EOF
 
-          sed -i 's|@mipmap/ic_launcher|@android:drawable/ic_menu_edit|' project/app/src/main/res/xml/method.xml
-
       - name: Build APK
         run: gradle -p project assembleDebug
 
